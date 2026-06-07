@@ -134,7 +134,7 @@ LinkRouter Pro includes premium access through StoreKit.
 ## Support
 
 Support Email: chenyao6134@gmail.com
-Support Link: [https://example.com/linkrouter-pro/support](https://github.com/chenyao6134/LinyRouterPro-Support/issues)
+Support Link: https://github.com/chenyao6134/LinyRouterPro-Support/issues
 
 For support, use the support email, support link, App Store support channel, project repository issue tracker, or the developer contact listed with the app. Please include your macOS version, LinkRouter Pro version, the browser or app involved, and a short description of the rule or link behavior you expected.
 
